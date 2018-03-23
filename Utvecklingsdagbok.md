@@ -40,6 +40,16 @@ Jag blev äntligen klar med min hemsida. Det var en lite svår process men allt 
 
 Jag fick inte in namnet på rätt plats i navigationsbaren så jag skippade den. Jag har inte skapat grids eftersom jag gjorde inte det från början så det blev lite svårare för mig. Anledningen till att jag inte lade några grids var för att jag var inte uppmärksam vilket ledde till ett problem senare i projektets gång.
 
+# 2018-03-9
+
+## Vad gick bra?
+
+Vi fick lära oss en ny sak och det är stasis.
+
+## Vad gick mindre bra?
+
+Allt var bara kaos med stasis. Jag hade ingen aning vad jag gjorde, vad den gör. Jag vet inte vad jag gör.
+
 # 2018-03-16
 
 ## Vad gick bra?
@@ -49,3 +59,13 @@ Jag har hoppat in i någon grupp och redovisade min hemsida med XD eftersom min 
 ## Vad gick mindre bra?
 
 Jag kan verkligen ingenting om photoshop så jag har bara lekt en del och har inte direkt fått något klart. 
+
+# 2018-03-23
+
+## Vad gick bra?
+
+Stasis hade jag fortfarande problem med men som tur så fick jag hjälp av min klasskamrat Vincent om varför ingenting fungerade. Det första var att det visade sig att min CSS-fil är döpt till "stan" istället för "mq1". Det andra var att vi var tvungen att döpa om min "new_index" till "index" för att allt ska kunna fungera och det gjorde det. Jag fixade till länkarna så att allt länkades på rätt plats och tagit bort några saker i HTML. 
+
+## Vad gick mindre bra?
+
+Ingenting gick bra från början för jag hade ingen aning vad jag skulle göra tills Vincent kom så löste det sig.
